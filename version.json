@@ -1,0 +1,12 @@
+{
+  "latest_version": "1.0.0",
+  "release_date": "2026-11-26",
+  "update_type": "full",
+  "changelog_vi": "Bổ sung cập nhật online từ kho phân phối ExtendTwin, kiểm tra SHA-256 và link tải cố định.",
+  "download_url_full": "https://github.com/huynhthanhphong86/ExtendTwin_realease/releases/download/v1.0.0/ExtendTwin_Setup.exe",
+  "full_size_bytes": 66363075,
+  "sha256_full": "0c8f05eaa94da630864c6efca2b0738c7549323743df6e01aafc2b8152968200",
+  "download_url_portable": "https://github.com/huynhthanhphong86/ExtendTwin_realease/releases/download/v1.0.0/ExtendTwin_Portable.zip",
+  "portable_size_bytes": 96943689,
+  "sha256_portable": "7a768f72c141f2d3e1e38bfff79551589cbe726c26253d45370405fd6f5ba1fd"
+}
